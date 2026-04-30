@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>$0.99 Websites — About</title>
+    <meta name="description" content="About the person behind $0.99 websites." />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="siteHeader">
+      <div class="container headerInner">
+        <a class="brand" href="index.html">
+          <span class="brandMark" aria-hidden="true"></span>
+          <span>$0.99 Websites</span>
+        </a>
+
+        <nav class="nav" aria-label="Primary navigation">
+          <a href="index.html" data-nav>Home</a>
+          <a href="about.html" data-nav>About</a>
+          <a href="contact.html" data-nav>Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <div class="container">
+        <section class="contentCard" aria-label="About content">
+          <h1 class="heroTitle outlineRed" style="margin-bottom: 10px">About me</h1>
+          <div class="aboutLayout">
+            <div class="avatar">
+              <img
+                src="assets/profile-placeholder.svg"
+                alt="Profile photo placeholder"
+                width="440"
+                height="440"
+              />
+            </div>
+
+            <div>
+              <p>
+                Hi! I’m your friendly website builder. I love taking ideas from a
+                quick conversation and turning them into clean, simple pages that
+                look great on any device.
+              </p>
+              <p>
+                If you need a one-page site for a small business, a portfolio, or
+                an event, I can help you ship fast—without making it complicated.
+                When you’re ready, send me a message and we’ll get it live.
+              </p>
+
+              <div class="ctaRow">
+                <a class="btn btnPrimary" href="contact.html">Contact me</a>
+                <a class="btn" href="index.html#pricing">See pricing</a>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="siteFooter">
+      <div class="container">
+        <small>© <span id="year"></span> $0.99 Websites</small>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById("year").textContent = String(new Date().getFullYear());
+    </script>
+    <script src="script.js"></script>
+  </body>
+</html>

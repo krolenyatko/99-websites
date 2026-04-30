@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>$0.99 Websites — Contact</title>
+    <meta
+      name="description"
+      content="Contact me to get a website for just $0.99 (basic tier)."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="siteHeader">
+      <div class="container headerInner">
+        <a class="brand" href="index.html">
+          <span class="brandMark" aria-hidden="true"></span>
+          <span>$0.99 Websites</span>
+        </a>
+
+        <nav class="nav" aria-label="Primary navigation">
+          <a href="index.html" data-nav>Home</a>
+          <a href="about.html" data-nav>About</a>
+          <a href="contact.html" data-nav>Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <div class="container">
+        <section class="contentCard" aria-label="Contact form">
+          <h1 class="heroTitle outlineRed" style="margin-bottom: 10px">
+            Contact me
+          </h1>
+          <p class="lede" style="margin-top: 0">
+            Fill this out and your email app will open with a pre-written message.
+          </p>
+
+          <form data-contact-form>
+            <div class="formRow">
+              <div class="field">
+                <label for="name">Name</label>
+                <input id="name" name="name" autocomplete="name" />
+              </div>
+
+              <div class="field">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" autocomplete="email" />
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="subject">Subject</label>
+              <input
+                id="subject"
+                name="subject"
+                placeholder="e.g. Basic $0.99 one-page website"
+              />
+            </div>
+
+            <div class="field">
+              <label for="message">Message (required)</label>
+              <textarea
+                id="message"
+                name="message"
+                required
+                placeholder="Tell me what you need: business name, what the site is for, any links, and the vibe you want."
+              ></textarea>
+            </div>
+
+            <div class="ctaRow">
+              <button class="btn btnPrimary" type="submit">Open email</button>
+              <a class="btn" href="index.html#pricing">Back to pricing</a>
+            </div>
+          </form>
+
+          <p class="help">
+            Prefer email directly? Write to <a data-direct-email href="#">you@example.com</a>.
+          </p>
+        </section>
+      </div>
+    </main>
+
+    <footer class="siteFooter">
+      <div class="container">
+        <small>© <span id="year"></span> $0.99 Websites</small>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById("year").textContent = String(new Date().getFullYear());
+    </script>
+    <script src="script.js"></script>
+  </body>
+</html>

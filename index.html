@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>$0.99 Websites — Home</title>
+    <meta
+      name="description"
+      content="Websites for everyone for just $0.99 — simple, fast, and affordable website builds."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="siteHeader">
+      <div class="container headerInner">
+        <a class="brand" href="index.html">
+          <span class="brandMark" aria-hidden="true"></span>
+          <span>$0.99 Websites</span>
+        </a>
+
+        <nav class="nav" aria-label="Primary navigation">
+          <a href="index.html" data-nav>Home</a>
+          <a href="about.html" data-nav>About</a>
+          <a href="contact.html" data-nav>Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <div class="container">
+        <section class="hero" aria-label="Hero">
+          <div class="heroCard">
+            <h1 class="heroTitle outlineRed">
+              Websites for everyone for just $0.99!
+            </h1>
+            <p class="subTitle outlineYellow">
+              yes, even cheaper then slice of New York pizza!
+            </p>
+            <p class="lede">
+              Need a clean, modern website without the sticker shock? Pick a tier
+              below and I’ll build something that looks great on phones and
+              desktops.
+            </p>
+
+            <div class="ctaRow" role="group" aria-label="Primary actions">
+              <a class="btn btnPrimary" href="contact.html">Get started</a>
+              <a class="btn" href="#pricing">See pricing</a>
+            </div>
+          </div>
+
+          <div class="heroCard" aria-label="How it works">
+            <p class="asideNote">
+              <strong>How it works</strong><br />
+              1) You tell me what you need<br />
+              2) I build and share a preview link<br />
+              3) You approve and we publish
+            </p>
+
+            <p class="asideNote" style="margin-top: 14px">
+              <strong>Great for</strong><br />
+              Small businesses, portfolios, event pages, product launches.
+            </p>
+          </div>
+        </section>
+
+        <h2 id="pricing" class="sectionTitle">Pricing tiers</h2>
+        <section class="pricingGrid" aria-label="Pricing tiers">
+          <article class="tier tierHighlight">
+            <div class="badge">Best deal</div>
+            <header class="tierHeader">
+              <h3 class="tierName">Basic</h3>
+              <div class="tierPrice">$0.99</div>
+            </header>
+            <ul>
+              <li>1-page website</li>
+              <li>Mobile-friendly layout</li>
+              <li>Simple contact link</li>
+              <li>Fast turnaround</li>
+            </ul>
+            <div class="ctaRow">
+              <a class="btn btnPrimary" href="contact.html">Choose Basic</a>
+            </div>
+          </article>
+
+          <article class="tier">
+            <header class="tierHeader">
+              <h3 class="tierName">Standard</h3>
+              <div class="tierPrice">$49</div>
+            </header>
+            <ul>
+              <li>3 pages (Home / About / Contact)</li>
+              <li>Contact form (mailto)</li>
+              <li>Light customization + revisions</li>
+              <li>Basic deployment help</li>
+            </ul>
+            <div class="ctaRow">
+              <a class="btn" href="contact.html">Choose Standard</a>
+            </div>
+          </article>
+
+          <article class="tier">
+            <header class="tierHeader">
+              <h3 class="tierName">Pro</h3>
+              <div class="tierPrice">$99</div>
+            </header>
+            <ul>
+              <li>Up to 5 pages</li>
+              <li>Basic SEO setup</li>
+              <li>Analytics (optional)</li>
+              <li>Priority support</li>
+            </ul>
+            <div class="ctaRow">
+              <a class="btn" href="contact.html">Choose Pro</a>
+            </div>
+          </article>
+        </section>
+      </div>
+    </main>
+
+    <footer class="siteFooter">
+      <div class="container">
+        <small>© <span id="year"></span> $0.99 Websites</small>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById("year").textContent = String(new Date().getFullYear());
+    </script>
+    <script src="script.js"></script>
+  </body>
+</html>
